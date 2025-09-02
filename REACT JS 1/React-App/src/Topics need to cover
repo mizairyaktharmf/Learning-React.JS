@@ -1,0 +1,52 @@
+React.js Learning Roadmap (Beginner → Advanced)
+1. Fundamentals of React (Beginner)
+
+What is React? Why React (vs vanilla JS)?
+Setting up project (CRA, Vite, Next.js later)
+JSX syntax
+Components (Functional components, props)
+Default props & PropTypes
+Conditional rendering (if, ternary, &&)
+Lists & Keys (.map)
+Events & event handling (onClick, onChange)
+useState (state management in components)
+
+2. Core React (Intermediate)
+
+useEffect (lifecycle, API calls, cleanup)
+Forms handling (controlled vs uncontrolled components)
+Lifting state up (passing data between components)
+React Router (navigation, params, nested routes)
+useRef & DOM manipulation
+Context API (global state management without Redux)
+Custom Hooks
+
+3. Advanced React (Company-Level)
+
+React performance optimization
+React.memo, useCallback, useMemo
+Lazy loading & code splitting
+Suspense & Error Boundaries
+
+State management libraries
+Redux Toolkit (must know for companies)
+Zustand / Jotai (modern alternatives)
+
+Data fetching patterns
+Fetch API, Axios
+React Query (TanStack Query)
+
+Authentication
+JWT, OAuth, role-based routes
+
+Testing React apps
+Jest, React Testing Library
+
+4. Professional React Development
+
+TypeScript with React (very important in companies now)
+Component libraries (Material UI, Shadcn UI, TailwindCSS)
+File & folder structure (scalable apps)
+API Integration (REST, GraphQL)
+Reusable components & design patterns
+Deployment (Vercel, Netlify, AWS, Docker basics)

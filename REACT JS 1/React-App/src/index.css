@@ -1,0 +1,45 @@
+.card {
+  background-color: #b4a5c9;
+  max-width: 200px;
+  max-height: fit-content;
+  border: 2px solid black;
+  border-radius: 5px;
+  font-family: sans-serif;
+  margin: 20px;
+  padding: 3px;
+  text-align: center;
+  display: inline-block;
+  
+}
+
+.card img {
+  width: 200px;
+  border-radius: 10%;
+}
+
+.changebold::after {
+  content: "NexCore Think";
+  color:#62389e;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-size: small;
+}
+
+.pbold::before{
+  content: "Price :-";
+  color: blue;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.btn {
+  border: 1px solid rgb(1, 84, 112);
+  border-radius: 5px;
+  font-weight: bold;
+}
+.img{
+  height: 75%;
+  width: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+}

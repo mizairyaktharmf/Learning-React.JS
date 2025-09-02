@@ -1,0 +1,84 @@
+{
+    "courses" : [
+        {
+        "id": 1,    
+        "name" :"HTML COURSE + 250 PRACTICAL",
+        "price" :250,
+        "image" :"http://localhost:3000/assets/html.png",
+        "rating" : 4, 
+        "show" : true
+        },
+
+        {
+        "id": 2,
+        "name" :"HTML COURSE + DEMO TRAINING 45 DAYS",
+        "price" :500,
+        "image" :"http://localhost:3000/assets/html_training.png",
+        "rating" : 4, 
+        "show" : true
+        },
+
+        {
+        "id": 3,
+        "name" :"CSS COURSE + 250 PRACTICAL",
+        "price" :300,
+        "image" :"http://localhost:3000/assets/css.png",
+        "rating" : 4, 
+        "show" : true
+        },
+
+        {
+        "id": 4,
+        "name" :"CSS COURSE + DEMO TRAINING 45 DAYS",
+        "price" :600,
+        "image" :"http://localhost:3000/assets/css_training.png",
+        "rating" : 4, 
+        "show" : true
+        },
+
+        {
+        "id": 5,
+        "name" :"JAVA SCRIPT COURSE + 250 PRACTICAL",
+        "price" :350,
+        "image" :"http://localhost:3000/assets/js.png",
+        "rating" : 4, 
+        "show" : true
+        },
+
+        {
+        "id": 6,
+        "name" :"JAVA SCRIPT COURSE + DEMO TRAINING 45 DAYS",
+        "price" :700,
+        "image" :"http://localhost:3000/assets/js_training.png",
+        "rating" : 4, 
+        "show" : true
+        },
+
+        {
+        "id": 7,
+        "name" :"REACT COURSE + 250 PRACTICAL",
+        "price" :500,
+        "image" :"http://localhost:3000/assets/react.png",
+        "rating" : 4, 
+        "show" : true
+        },
+
+        {
+        "id": 8,
+        "name" :"REACT FULL COURSE + INTERNSHIP ",
+        "price" :1000,
+        "image" :"http://localhost:3000/assets/react_internship.png",
+        "rating" : 4, 
+        "show" : true
+        },
+
+        {
+        "id" :9,
+        "name" :"MERN STACK FULL COURSE + 6 MONTH PAID INTERN",
+        "price" :1500,
+        "image" :"http://localhost:3000/assets/mern.png",
+        "rating" : 4, 
+        "show" : true
+        }
+    ]
+}
